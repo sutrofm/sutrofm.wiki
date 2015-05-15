@@ -1,0 +1,21 @@
+Welcome to the rdio-party wiki!
+
+Who  (ya'll should add links/details if you'd like to):
+ - Devin
+ - Brandon
+ - Emily
+ - Holly
+ - Jacques
+ - Mike
+ - Marek
+ - Gabe
+ - Rebecca
+ - Jose
+
+Meetings / Plans / Action Items:
+
+ - **2015-05-15**
+     - [ ] iOS upgrade to the new SDK (OAuth 2) (Gabe)
+     - [ ] Actually try to re-write the backend to use Redis/Django/AWS (Emily, Holly, Jacques, Marek)
+     - [ ] Allow for different party types (Rebecca)
+     - [ ] Maybe look into less clobbering of the DOM/flickering in the client (Jose)
