@@ -16,6 +16,6 @@ Meetings / Plans / Action Items:
 
  - **2015-05-15**
      - [ ] iOS upgrade to the new SDK (OAuth 2) (Gabe)
-     - [ ] Actually try to re-write the backend to use Redis/Django/AWS (Emily, Holly, Jacques, Marek)
+     - [ ] [Actually try to re-write the backend to use Redis/Django/AWS](https://github.com/dasevilla/rdio-party/wiki/Backend-Re-Write) (Emily, Holly, Jacques, Marek)
      - [ ] Allow for different party types (Rebecca)
      - [ ] Maybe look into less clobbering of the DOM/flickering in the client (Jose)
