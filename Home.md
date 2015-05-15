@@ -12,6 +12,11 @@ Who  (ya'll should add links/details if you'd like to):
  - Rebecca
  - Jose
 
+Existing costs:
+
+- $50 monthly for Firebase (Brandon!)
+- ~$80 monthly AWS (Brandon!!)
+
 Meetings / Plans / Action Items:
 
  - **2015-05-15**
