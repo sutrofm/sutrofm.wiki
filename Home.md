@@ -5,7 +5,7 @@ Who  (ya'll should add links/details if you'd like to):
  - Brandon
  - Emily
  - Holly
- - Jacques
+ - [Jacques-Olivier](https://twitter.com/jackdbernier)
  - [Mike](https://twitter.com/mikengarrett)
  - Marek
  - Gabe
