@@ -4,7 +4,7 @@ Who  (ya'll should add links/details if you'd like to):
  - Devin
  - Brandon
  - Emily
- - Holly
+ - [Holly](https://twitter.com/phrenchphry11)
  - [Jacques-Olivier](https://twitter.com/jackdbernier)
  - [Mike](https://twitter.com/mikengarrett)
  - Marek
