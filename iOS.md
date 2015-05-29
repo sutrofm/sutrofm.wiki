@@ -1,1 +1,1 @@
-The iOS client wiki lives in its own repo and can be found here [https://github.com/gabek/SutroIOS/wiki](https://github.com/gabek/SutroIOS/wiki)
+The iOS client wiki lives in its own repo and can be found here [https://github.com/sutrofm/SutroIOS/wiki](https://github.com/sutrofm/SutroIOS/wiki)
