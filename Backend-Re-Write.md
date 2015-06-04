@@ -89,8 +89,7 @@ GET /api/users
 [
   {
     id: 1,
-    firstName: 'Whatever',
-    lastName: 'Johnson',
+    displayName: 'Whatever',
     iconUrl: 'http://...'
     rdioKey: 's420'
   },
