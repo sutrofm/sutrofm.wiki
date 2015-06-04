@@ -27,7 +27,7 @@ GET /api/parties     # list active parties only.
   }
 ]
 
-GET /api/parties/[name]
+GET /api/parties/[id]
 {
     id: 1,
     currentTrack: {
@@ -41,6 +41,7 @@ GET /api/parties/[name]
      firstName: ''
     }],
     name: '',
+    theme: 'Moose',
     queue: [{
         track: {rdioKey: 't123'},
         addedBy: {id: 1, rdioKey: 's123'},
@@ -48,7 +49,7 @@ GET /api/parties/[name]
     }]
 }
 
-GET /api/parties/[name]/messages
+GET /api/parties/[id]/messages
 [
 {
     type: Chat,
