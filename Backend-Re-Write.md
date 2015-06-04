@@ -85,4 +85,16 @@ GET /api/parties/[id]/messages
 },
 ]
 
+GET /api/users
+[
+  {
+    id: 1,
+    firstName: 'Whatever',
+    lastName: 'Johnson',
+    iconUrl: 'http://...'
+    rdioKey: 's420'
+  },
+  ...
+]
+
 ```
