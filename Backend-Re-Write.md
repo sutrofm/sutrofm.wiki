@@ -97,3 +97,34 @@ GET /api/users
 ]
 
 ```
+
+##Broadcast Message Routing
+Connect to
+ws://sutro.fm/ws/parties/<party_name>
+Send messages in JSON blob, route with `message_type`, payload in `data`
+```
+{
+  'message_type': 'player'
+  'data': {
+    'trackKey': 't666',
+    'trackPosition': 12
+  }
+}
+
+{
+  'message_type': 'chat',
+  'data': {
+    'type': 'message',
+    'message': 'Wow i love this songer'
+  }
+}
+
+{
+  'message_type': 'party',
+  'data': {
+    'theme': 'Meow meow meow',
+    'name': 'It's the Cat Party',
+    'id': 'cat_party'
+  }
+}
+```
