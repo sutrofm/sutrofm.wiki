@@ -9,22 +9,25 @@ Emily, Holly, Jacques, and Marek are working on that.
 
 ```
 GET /api/parties     # list active parties only.
-[
-  {
-    id: 1,
-    partyType: enum
-    currentTrack: {
-        rdioKey: 't12456'
-        position: 12000 
-    },
-    people: [{
-     id: 1
-     rdioKey: 's123',
-     iconUrl: 'http://...',
-     firstName: 'Bob'
-    }],
-    name: 'Awesome is Ok'
-  }
+{
+  results:[
+    {
+      id: 1,
+      partyType: enum
+      currentTrack: {
+          rdioKey: 't12456'
+          position: 12000 
+      },
+      people: [{
+       id: 1
+       rdioKey: 's123',
+       iconUrl: 'http://...',
+       firstName: 'Bob'
+      }],
+      name: 'Awesome is Ok'
+    }
+  ],
+  total: 1
 ]
 
 GET /api/parties/[id]
