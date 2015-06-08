@@ -88,6 +88,23 @@ GET /api/parties/[id]/messages
 },
 ]
 
+GET /api/parties/[id]/queue
+[
+  {
+    'track_key': 't123',
+    'submitter': {
+      id: 1,
+      displayName: 'Joe Somebody',
+      iconUrl: 'http://...'
+      rdioKey: 's666'
+    },
+    'upvotes': [1, 2, 3] // User ids,
+    'downvotes': [4, 5] // User ids,
+    'timestamp': '2015-06-08T17:33:08.618882'
+  },
+  ...
+]
+
 GET /api/users
 [
   {
