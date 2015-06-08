@@ -91,7 +91,7 @@ GET /api/parties/[id]/messages
 GET /api/parties/[id]/queue
 [
   {
-    'track_key': 't123',
+    'trackKey': 't123',
     'submitter': {
       id: 1,
       displayName: 'Joe Somebody',
