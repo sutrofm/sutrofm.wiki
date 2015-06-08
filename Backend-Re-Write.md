@@ -105,6 +105,15 @@ GET /api/parties/[id]/queue
   ...
 ]
 
+POST /api/party/[id]/queue
+{
+  trackKey: 't123'
+}
+=>
+{
+  'success': True
+}
+
 GET /api/users
 [
   {
