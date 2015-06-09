@@ -4,6 +4,7 @@ We're trying to move towards Redis + Django + Websockets running on an AWS EC2 i
 
 Emily, Holly, Jacques, and Marek are working on that.
 
+Note: all objects returned from GET requests come inside a 'results' field.
 
 ## API draft
 
