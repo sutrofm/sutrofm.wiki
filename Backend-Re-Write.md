@@ -54,11 +54,6 @@ GET /api/party/[id]
 
 POST /api/party/[id]/messages
 {
-  'messageType': 'Favorite'
-  'trackId': 't432',
-}
-
-{
   'messageType': 'Chat'
   'message': 'ohai!',
 }
