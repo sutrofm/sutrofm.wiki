@@ -54,7 +54,7 @@ GET /api/party/[id]
 
 POST /api/party/[id]/messages
 {
-  'messageType': 'Chat'
+  'type': 'Chat'
   'message': 'ohai!',
 }
 
