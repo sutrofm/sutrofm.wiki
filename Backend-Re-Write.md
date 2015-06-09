@@ -30,9 +30,9 @@ GET /api/parties     # list active parties only.
   total: 1
 ]
 
-GET /api/parties/[id]
+GET /api/party/[id]
 {
-    id: 1,
+    id: '8r39028950483290w583',
     currentTrack: {
         rdioKey: 't123'
         position: 123000
@@ -52,7 +52,18 @@ GET /api/parties/[id]
     }]
 }
 
-GET /api/parties/[id]/messages
+POST /api/party/[id]/messages
+{
+  'messageType': 'Favorite'
+  'trackId': 't432',
+}
+
+{
+  'messageType': 'Chat'
+  'message': 'ohai!',
+}
+
+GET /api/party/[id]/messages
 [
 {
     type: Chat,
@@ -88,9 +99,10 @@ GET /api/parties/[id]/messages
 },
 ]
 
-GET /api/parties/[id]/queue
+GET /api/party/[id]/queue
 [
   {
+    'id': '594398504393405',
     'trackKey': 't123',
     'submitter': {
       id: 1,
@@ -112,6 +124,7 @@ POST /api/party/[id]/enqueue
 =>
 {
   'success': True
+  'id': '5894032859043'
 }
 
 GET /api/users
@@ -124,6 +137,57 @@ GET /api/users
   },
   ...
 ]
+
+GET /api/user/[id]
+{
+    id: 1,
+    displayName: 'Whatever',
+    iconUrl: 'http://...'
+    rdioKey: 's420'
+}
+
+POST /api/party/[id]/queue/upvote
+{
+  id: '594358943908534',
+}
+==>
+{
+  'success': True
+}
+
+POST /api/party/[id]/queue/downvote
+{
+  id: '594358943908534',
+}
+==>
+{
+  'success': True
+}
+
+POST /api/party/[id]/favorite
+{
+  trackKey: 't1234',
+}
+==>
+{
+  'success': True
+}
+
+POST /api/party/[id]/unfavorite
+{
+  trackKey: 't1234',
+}
+==>
+{
+  'success': True
+}
+
+POST /api/party/[id]/vote_to_skip
+{}
+==>
+{
+  'success': True
+}
 
 ```
 
