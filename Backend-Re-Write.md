@@ -113,7 +113,7 @@ GET /api/party/[id]/queue
   ...
 ]
 
-POST /api/party/[id]/queue/enqueue
+POST /api/party/[id]/queue/add
 {
   trackKey: 't123'
 }
