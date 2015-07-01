@@ -113,7 +113,7 @@ GET /api/party/[id]/queue
   ...
 ]
 
-POST /api/party/[id]/enqueue
+POST /api/party/[id]/queue/enqueue
 {
   trackKey: 't123'
 }
@@ -121,6 +121,15 @@ POST /api/party/[id]/enqueue
 {
   'success': True
   'id': '5894032859043'
+}
+
+POST /api/party/[id]/queue/remove
+{
+  id: 'itsaqueueentryid'
+}
+=>
+{
+  'success': True
 }
 
 GET /api/users
