@@ -194,6 +194,8 @@ POST /api/party/[id]/vote_to_skip
   'success': True
 }
 
+GET /api/ping
+{}
 ```
 
 ##Broadcast Message Routing
