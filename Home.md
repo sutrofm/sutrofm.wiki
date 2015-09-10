@@ -20,7 +20,7 @@ Existing costs:
 Meetings / Plans / Action Items:
 
  - **2015-05-15**
-     - [ ] iOS upgrade to the new SDK (OAuth 2) (Gabe)
+     - [X] iOS upgrade to the new SDK (OAuth 2) (Gabe)
      - [ ] [Actually try to re-write the backend to use Redis/Django/AWS](/dasevilla/rdio-party/wiki/Backend-Re-Write) (Emily, Holly, Jacques, Marek)
      - [ ] [Allow for different party types](/dasevilla/rdio-party/wiki/Party-Pages) (Rebecca)
      - [ ] Maybe look into less clobbering of the DOM/flickering in the client (Jose)
