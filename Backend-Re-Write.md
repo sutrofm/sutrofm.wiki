@@ -56,7 +56,7 @@ GET /api/party/[id]
 POST /api/party/[id]/messages
 {
   'type': 'Chat'
-  'message': 'ohai!',
+  'text': 'ohai!',
 }
 
 GET /api/party/[id]/messages
@@ -68,7 +68,7 @@ GET /api/party/[id]/messages
         id: 1,
         rdioKey: 's123'
     },
-    message: 'Hello Party people!'
+    text: 'Hello Party people!'
 },
 {
     type: Favorite,
