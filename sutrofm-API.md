@@ -1,6 +1,5 @@
 ```
 GET /api/parties     # list active parties only.
-results: [
 {
     results: [
     {
@@ -21,12 +20,11 @@ results: [
             icon: "http://rdiodynimages0-a.akamaihd.net/?l=s123456-1"
         }
         ],
-            id: "party_party_party",
-            name: "party_party_party"
-        }
+        id: "party_party_party",
+        name: "party_party_party"
+    }
     ]
 }
-]
 
 GET /api/party/[id]
 {
