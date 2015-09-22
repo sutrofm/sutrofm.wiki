@@ -12,7 +12,13 @@ results: [
         people: [
         {
             display_name: "Mister Duck",
-            id: "s123456"
+            user_url: "http://rdio.com/people/misterduck/",
+            last_check_in: "2015-09-22T05:11:38.158198",
+            party_id: "hello",
+            is_active: true,
+            id: "s123456",
+            rdio_key: "s123456",
+            icon: "http://rdiodynimages0-a.akamaihd.net/?l=s123456-1"
         }
         ],
             id: "party_party_party",
@@ -33,7 +39,13 @@ GET /api/party/[id]
             people: [
                 {
                     display_name: "Mister Duck",
-                    id: "s123456"
+                    user_url: "http://rdio.com/people/misterduck/",
+                    last_check_in: "2015-09-22T05:11:38.158198",
+                    party_id: "hello",
+                    is_active: true,
+                    id: "s123456",
+                    rdio_key: "s123456",
+                    icon: "http://rdiodynimages0-a.akamaihd.net/?l=s123456-1"
                 }
             ],
             id: "party_party_party",
