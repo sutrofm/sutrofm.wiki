@@ -74,6 +74,7 @@ POST /api/party/[id]/messages
     ]
 }
 
+GET /api/party/[id]/queue
 {
     results: [
     {
@@ -84,12 +85,12 @@ POST /api/party/[id]/messages
         user_key: "s123456",
         submitter: {
             display_name: "Mister Duck",
-            user_url: "http://rdio.com/people/superemily/",
+            user_url: "http://rdio.com/people/misterduck/",
             last_check_in: "2015-09-18T21:59:07.047401",
             rdio_key: "s123456",
             is_online: true,
             id: "s123456",
-            icon: "http://rdiodynimages0-a.akamaihd.net/?l=s971822-1"
+            icon: "http://rdiodynimages0-a.akamaihd.net/?l=s123456-1"
         },
             upvotes: [
                 "s123456"
@@ -116,4 +117,56 @@ POST /api/party/[id]/messages
         }
     ]
 }
+
+GET /api/users
+{
+    results: [
+    {
+        display_name: "Mister Duck",
+        user_url: "http://rdio.com/people/misterduck/",
+        last_check_in: "2015-09-22T05:11:38.158198",
+        party_id: "hello",
+        is_active: true,
+        id: "s123456",
+        rdio_key: "s123456",
+        icon: "http://rdiodynimages0-a.akamaihd.net/?l=s123456-1"
+        },
+        {
+            display_name: "Mister Moose",
+            user_url: "http://rdio.com/people/mistermoose/",
+            last_check_in: "2015-09-21T20:49:39.865976",
+            party_id: "hello",
+            is_active: false,
+            id: "s654321",
+            rdio_key: "s654321",
+            icon: "http://rdiodynimages1-a.akamaihd.net/?l=s654321-2"
+        },
+        {
+            display_name: "Mister Goose",
+            user_url: "http://rdio.com/people/mistergoose/",
+            last_check_in: "2015-09-21T18:59:13.233572",
+            party_id: "hello",
+            is_active: false,
+            id: "s123123,
+            rdio_key: "s123123",
+            icon: "http://rdiodynimages2-a.akamaihd.net/?l=s123123-1"
+        }
+    ]
+}
+
+GET /api/user/[id]
+{
+    results: {
+        display_name: "Mister Duck",
+        user_url: "http://rdio.com/people/misterduck/",
+        last_check_in: "2015-09-22T05:11:38.158198",
+        party_id: "hello",
+        is_active: false,
+        id: "s123456",
+        rdio_key: "s123456",
+        icon: "http://rdiodynimages0-a.akamaihd.net/?l=s123456-1"
+    }
+}
+
+
 ```
